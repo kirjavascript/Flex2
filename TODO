@@ -8,7 +8,13 @@
 
 
     TODO:
+    selbi: scrollto when making a new object
+
     make the buttons look more clickable
+
+    scale sprite
+
+    save when size 0 crashes
 
     radiotails stuff (hide sprites)
 
@@ -25,7 +31,6 @@
     put each load type in boxes, rename to LOAD ALL, make the dropzone target the whole box?
 
     when importing, figure out how to line up sprites
-
 
 ---
     persist comments?

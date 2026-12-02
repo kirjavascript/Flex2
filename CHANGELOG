@@ -7,6 +7,7 @@
 - Add Reuse Tiles import option: when off, each frame only shares tiles with itself, keeping its DPLCs in one run
 - Optimize DPLCs uses fewer entries by loading tiles in art order when a frame shares no data with others
 - Saving now errors when a value doesn't fit its field, instead of writing a corrupted file
+- Only one instance can be loaded at once
 - Fix pieces using VRAM tiles pointing at art tile 0 after toggling DPLCs
 - Fix resizing the canvas resetting the pan position
 - Fix lag when scrolling the Settings tab in large windows

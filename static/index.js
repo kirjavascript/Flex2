@@ -53,7 +53,17 @@ function createWindow() {
 
 app.allowRendererProcessReuse = true;
 
-app.on('ready', createWindow);
+if (!app.requestSingleInstanceLock()) {
+    app.quit();
+} else {
+    app.on('second-instance', () => {
+        const [win] = BrowserWindow.getAllWindows();
+        if (!win) return;
+        if (win.isMinimized()) win.restore();
+        win.focus();
+    });
+    app.on('ready', createWindow);
+}
 
 app.on('window-all-closed', () => {
     if (process.platform !== 'darwin') {
